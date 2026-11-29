@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дата и время — барбершоп «Контур»</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <div class="booking">
+    <header class="header">
+      <a class="back-link" href="https://www.figma.com/proto/b8ItqxlZuNev55y56wccrO?node-id=2-80&amp;starting-point-node-id=2%3A80" aria-label="Назад к выбору мастера в прототипе">
+        <img class="back-icon" src="images/back.svg" width="24" height="24" alt="">
+      </a>
+      <span class="brand">КОНТУР</span>
+      <span class="brand-caption">БАРБЕРШОП</span>
+    </header>
+
+    <main class="content">
+      <nav class="progress" aria-label="Шаг 3 из 5: выбор даты и времени">
+        <span class="progress-bar progress-bar--done"></span>
+        <span class="progress-bar progress-bar--done"></span>
+        <span class="progress-bar progress-bar--done" aria-current="step"></span>
+        <span class="progress-bar"></span>
+        <span class="progress-bar"></span>
+      </nav>
+      <p class="step">ШАГ 3 ИЗ 5 / ВРЕМЯ</p>
+      <h1 class="title">Дата и время</h1>
+      <p class="intro">Выберите удобный день и свободное время.</p>
+
+      <form class="appointment" aria-label="Выбор даты и времени визита">
+        <fieldset class="date-picker">
+          <legend class="month">ДЕКАБРЬ</legend>
+          <div class="days">
+            <div class="choice">
+              <input class="choice-input date-input" type="radio" name="date" id="day-4" value="2026-12-04" checked>
+              <label class="choice-label" for="day-4">4 · Пт</label>
+            </div>
+            <div class="choice">
+              <input class="choice-input date-input" type="radio" name="date" id="day-5" value="2026-12-05">
+              <label class="choice-label" for="day-5">5 · Сб</label>
+            </div>
+            <div class="choice">
+              <input class="choice-input date-input" type="radio" name="date" id="day-6" value="2026-12-06">
+              <label class="choice-label" for="day-6">6 · Вс</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <section class="day-panel day-panel--4" aria-labelledby="slots-4-title">
+          <h2 class="section-title" id="slots-4-title">Свободное время</h2>
+          <div class="slots">
+            <div class="choice"><input class="choice-input" type="radio" name="time-4" id="time-4-11" value="11:00"><label class="choice-label" for="time-4-11">11:00</label></div>
+            <div class="choice"><input class="choice-input" type="radio" name="time-4" id="time-4-12" value="12:00"><label class="choice-label" for="time-4-12">12:00</label></div>
+            <button class="busy-slot" type="button" disabled aria-label="13:30 — занято">13:30</button>
+            <button class="busy-slot" type="button" disabled aria-label="15:00 — занято">15:00</button>
+            <button class="busy-slot" type="button" disabled aria-label="17:30 — занято">17:30</button>
+            <button class="busy-slot" type="button" disabled aria-label="19:00 — занято">19:00</button>
+          </div>
+          <p class="hint">Серым отмечено занятое время</p>
+        </section>
+
+        <section class="day-panel day-panel--5" aria-labelledby="empty-title">
+          <div class="empty-state">
+            <h2 class="empty-title" id="empty-title">На этот день мест нет</h2>
+            <p class="empty-description">Выберите другую дату.</p>
+            <label class="next-date" for="day-6">Посмотреть 6 декабря</label>
+          </div>
+        </section>
+
+        <section class="day-panel day-panel--6" aria-labelledby="slots-6-title">
+          <h2 class="section-title" id="slots-6-title">Свободное время</h2>
+          <div class="slots">
+            <div class="choice"><input class="choice-input" type="radio" name="time-6" id="time-6-1030" value="10:30"><label class="choice-label" for="time-6-1030">10:30</label></div>
+            <button class="busy-slot" type="button" disabled aria-label="12:00 — занято">12:00</button>
+            <div class="choice"><input class="choice-input" type="radio" name="time-6" id="time-6-14" value="14:00"><label class="choice-label" for="time-6-14">14:00</label></div>
+            <button class="busy-slot" type="button" disabled aria-label="16:30 — занято">16:30</button>
+            <button class="busy-slot" type="button" disabled aria-label="18:00 — занято">18:00</button>
+            <button class="busy-slot" type="button" disabled aria-label="19:30 — занято">19:30</button>
+          </div>
+          <p class="hint">Серым отмечено занятое время</p>
+        </section>
+      </form>
+    </main>
+  </div>
+</body>
+</html>
