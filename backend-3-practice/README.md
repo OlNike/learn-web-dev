@@ -1,19 +1,15 @@
 # [Backend] Задание 3: SQLAlchemy и Alembic
 
-Автор: Олеся (Olesya).
+Автор: Олеся.
 
 Оба пункта PDF «Задания-3» выполнены: SQLAlchemy-модель `Master`, таблица `masters` в SQLite и API на FastAPI. Данные читаются из базы при каждом запросе, а не из Python-списка.
 
 ## Запуск
-
 Нужен **Python 3.11 или новее**. Откройте терминал в папке `backend-3-practice`.
-
 Создайте виртуальное окружение:
-
 ```bash
 python3 -m venv .venv
 ```
-
 Активируйте его:
 
 ```bash
@@ -25,7 +21,6 @@ source .venv/bin/activate
 # Windows PowerShell
 .venv\Scripts\Activate.ps1
 ```
-
 На Windows при создании окружения вместо `python3` можно использовать `python`.
 
 После активации выполните:
@@ -71,7 +66,6 @@ python -m uvicorn main:app --reload
 ```json
 {"id": 1, "name": "Анна", "specialization": "Парикмахер"}
 ```
-
 Если ID отсутствует, например `/masters/999`, возвращается HTTP **404 Not Found**:
 
 ```json
@@ -81,7 +75,6 @@ python -m uvicorn main:app --reload
 Нечисловой ID обрабатывается стандартной валидацией FastAPI с кодом 422.
 
 ## База данных и миграции
-
 - По умолчанию используется файл `salon.db` рядом с исходниками.
 - Поля таблицы `masters`: `id` (целочисленный первичный ключ), `name`, `specialization`. Все поля обязательны.
 - Данные сохраняются после перезапуска приложения.
@@ -98,7 +91,6 @@ python -m alembic check
 Для **пустой тестовой базы**, если требуется проверить откат, можно выполнить `python -m alembic downgrade base`, затем `python -m alembic upgrade head`. Откат удаляет таблицу вместе с её данными.
 
 ## Файлы
-
 - `main.py` — FastAPI и GET-обработчики.
 - `database.py` — SQLite, SQLAlchemy Engine, Base и сессии.
 - `models.py` — модель `Master`.
