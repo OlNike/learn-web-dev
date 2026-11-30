@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дата и время — барбершоп «Контур»</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <div class="booking">
+    <header class="header">
+      <a class="back-link" href="https://www.figma.com/proto/b8ItqxlZuNev55y56wccrO?node-id=2-80&amp;starting-point-node-id=2%3A80" aria-label="Назад к выбору мастера в прототипе">
+        <img class="back-icon" src="images/back.svg" width="24" height="24" alt="">
+      </a>
+      <span class="brand">КОНТУР</span>
+      <span class="brand-caption">БАРБЕРШОП</span>
+    </header>
+    <main class="content">
+      <nav class="progress" aria-label="Шаг 3 из 5: выбор даты и времени">
+        <span class="progress-bar progress-bar--done"></span>
+        <span class="progress-bar progress-bar--done"></span>
+        <span class="progress-bar progress-bar--done" aria-current="step"></span>
+        <span class="progress-bar"></span>
+        <span class="progress-bar"></span>
+      </nav>
+      <p class="step">ШАГ 3 ИЗ 5 / ВРЕМЯ</p>
+      <h1 class="title">Дата и время</h1>
+      <p class="intro">Выберите удобный день и свободное время.</p>
+      <section class="calendar" aria-labelledby="month-title">
+        <div class="calendar-heading">
+          <h2 class="month-title" id="month-title" aria-live="polite"></h2>
+          <div class="month-controls">
+            <button class="month-button" id="previous-month" type="button" aria-label="Предыдущий месяц">‹</button>
+            <button class="month-button" id="next-month" type="button" aria-label="Следующий месяц">›</button>
+          </div>
+        </div>
+        <div class="weekdays" aria-hidden="true">
+          <span class="weekday">Пн</span><span class="weekday">Вт</span>
+          <span class="weekday">Ср</span><span class="weekday">Чт</span>
+          <span class="weekday">Пт</span><span class="weekday">Сб</span>
+          <span class="weekday">Вс</span>
+        </div>
+        <div class="calendar-grid" id="calendar-grid" role="group" aria-label="Дни месяца"></div>
+      </section>
+      <section class="time-picker" aria-labelledby="time-title">
+        <h2 class="section-title" id="time-title">Свободное время</h2>
+        <p class="selected-date-caption" id="selected-date-caption"></p>
+        <div class="slots" id="time-slots" role="group" aria-label="Время визита"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <h3 class="empty-title">На этот день мест нет</h3>
+          <p class="empty-description">Выберите другую дату.</p>
+        </div>
+        <p class="hint" id="time-hint">Серым отмечено занятое время</p>
+      </section>
+      <noscript class="no-script">Для выбора даты и времени включите JavaScript в браузере.</noscript>
+    </main>
+    <footer class="selection-panel" aria-label="Выбранные дата и время">
+      <p class="selection-label">ВАШ ВИЗИТ</p>
+      <p class="selection-value" id="selection-summary" role="status" aria-live="polite" aria-atomic="true"></p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
