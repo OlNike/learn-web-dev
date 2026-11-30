@@ -1,19 +1,15 @@
 # [Backend] Задание 4: Pydantic и создание услуг
 
-Автор: Олеся (Olesya).
+Автор: Олеся.
 
 Выполнены оба пункта PDF «Задания-4»: модель `ServiceCreate` с ограничениями и `POST /services`, сохраняющий корректные услуги в SQLite через SQLAlchemy. Основа — приложение третьей практики, с сохранёнными методами чтения мастеров.
 
 ## Запуск
-
 Нужен **Python 3.11 или новее**. Откройте терминал в папке `backend-4-practice`.
-
 ```bash
 python3 -m venv .venv
 ```
-
 Активируйте окружение:
-
 ```bash
 # macOS / Linux
 source .venv/bin/activate
@@ -23,9 +19,7 @@ source .venv/bin/activate
 # Windows PowerShell
 .venv\Scripts\Activate.ps1
 ```
-
 На Windows при создании окружения можно использовать `python` вместо `python3`.
-
 После активации:
 
 ```bash
@@ -116,11 +110,9 @@ ID 1 получится в новой базе при первом создан�
 ```bash
 python -m alembic check
 ```
-
 Также сохранены `GET /masters`, фильтр `GET /masters?specialization=Парикмахер` и `GET /masters/{master_id}`. Новые маршруты редактирования и удаления не добавлялись.
 
 ## Файлы и сдача
-
 - `schemas.py` — Pydantic-модели `ServiceCreate`, `ServiceRead`, `MasterRead`.
 - `models.py` — SQLAlchemy-модели.
 - `main.py` — API.
@@ -128,7 +120,6 @@ python -m alembic check
 - `seed.py` — начальные категории и мастера.
 - `migrations/`, `alembic.ini` — миграции.
 - `requirements.txt` — зависимости.
-
 Для сдачи подходит ссылка на папку или ZIP со всеми файлами. В архиве нет виртуального окружения, временной базы и кэша. Предыдущие работы не изменены.
 
 Справка: [ограничения Pydantic](https://docs.pydantic.dev/latest/concepts/fields/), [коды ответов FastAPI](https://fastapi.tiangolo.com/tutorial/response-status-code/).
